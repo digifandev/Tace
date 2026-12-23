@@ -1,5 +1,8 @@
 # Tace
 
+Publikálás? 
+- Lehet, hogy már csak 1-2 nap. Ahogy ígértem karácsonyra vagy picivel utánra elkészül a programn első hivatalos verziója. :D
+
 # Update: V:?
 V:3 
 - Kész a honlap.
